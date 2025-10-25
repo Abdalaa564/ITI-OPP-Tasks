@@ -1,0 +1,22 @@
+ Lab Assignments
+          
+            ///3 Build Employee ,Department [deptId,DeptName],HireDate[day,month,year]
+            ///
+            ////Employee
+            ///ssn
+            ///name
+            ///age
+            ///department
+            ///hiredate
+            // Manger 
+            //name 
+            // title
+            //DeptName 
+          
+            ///
+            /////Try Composition and association
+            ///
+            ///2- one Employee read and write 
+            ///3- array of  three Employees read and write 
+            #endregion
+

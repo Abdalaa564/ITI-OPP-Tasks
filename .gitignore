@@ -1,0 +1,43 @@
+# Build results
+bin/
+obj/
+Debug/
+Release/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.dbmdl
+
+# Visual Studio files
+.vs/
+*.psess
+*.vsp
+*.vspx
+*.ncb
+*.opendb
+
+# Backup & log files
+*.log
+*.tmp
+*.zip
+*.bak
+
+# Compiled binaries
+*.exe
+*.dll
+*.pdb
+
+# Other
+Thumbs.db
+
+*.db
+*.mdf
+*.ldf
+
+# Entity Framework Migrations cache
+Migrations/obj/
+Migrations/bin/
